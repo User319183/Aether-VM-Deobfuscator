@@ -1,0 +1,32 @@
+{
+  "name": "aether-deobfuscator",
+  "version": "1.0.0",
+  "description": "Deobfuscator for Aether PS VM obfuscated JavaScript code",
+  "main": "src/index.js",
+  "bin": {
+    "aether-deob": "./src/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/index.js examples/sample.js -o examples/deobfuscated.js"
+  },
+  "keywords": [
+    "deobfuscator",
+    "javascript",
+    "aether",
+    "vm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/generator": "^7.28.5",
+    "@babel/parser": "^7.28.5",
+    "@babel/traverse": "^7.28.5",
+    "@babel/types": "^7.28.5",
+    "chalk": "^5.6.2",
+    "commander": "^11.1.0",
+    "ora": "^7.0.1"
+  }
+}
